@@ -1,0 +1,4 @@
+write WIFI_SSID "myssid"
+write WIFI_PASSWORD "mypassword"
+write MQTT_SERVER "myhost"
+write MQTT_PASSWORD "noauthyet"
